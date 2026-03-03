@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="Prepare for placements — Aptitude, DSA, Technical & HR. Notes, practice problems, and solutions.">
+    <title>Preparation Hub — CareerLaunch</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <!-- Navbar -->
+    <nav class="navbar" id="navbar">
+        <div class="container">
+            <a href="index.html" class="nav-logo">
+                <span class="logo-icon">🚀</span>
+                <span>Career<span class="gradient-text">Launch</span></span>
+            </a>
+            <div class="nav-links" id="navLinks">
+                <a href="index.html">Home</a>
+                <a href="jobs.html">Jobs</a>
+                <a href="preparation.html" class="active">Preparation</a>
+                <a href="companies.html">Companies</a>
+                <a href="dsa.html">DSA Sheet</a>
+            </div>
+            <button class="hamburger" id="hamburger" aria-label="Toggle menu">
+                <span></span><span></span><span></span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Page Header -->
+    <div class="page-header">
+        <div class="container">
+            <h1><span class="gradient-text">Preparation Hub</span></h1>
+            <p>Master Aptitude, Data Structures & Algorithms, Technical subjects, and HR interviews — all in one place.
+            </p>
+        </div>
+    </div>
+
+    <!-- Tabs -->
+    <section class="section" style="padding-top:0;">
+        <div class="container">
+            <div class="tabs" id="prepTabs">
+                <button class="tab-btn active" data-tab="aptitude">📊 Aptitude</button>
+                <button class="tab-btn" data-tab="dsa">💻 DSA</button>
+                <button class="tab-btn" data-tab="technical">⚙️ Technical</button>
+                <button class="tab-btn" data-tab="hr">🤝 HR</button>
+            </div>
+
+            <!-- APTITUDE TAB -->
+            <div class="tab-content active" id="tab-aptitude">
+                <div class="grid-2 mb-8">
+                    <div class="glass-card notes-card">
+                        <h4>📐 Quantitative Aptitude</h4>
+                        <ul>
+                            <li><strong>Number System:</strong> Divisibility, HCF & LCM, Remainders, Units digit</li>
+                            <li><strong>Percentage:</strong> Successive %, profit/loss, discount problems</li>
+                            <li><strong>Ratio & Proportion:</strong> Mixtures, alligation, partnership</li>
+                            <li><strong>Time & Work:</strong> Pipes & cisterns, efficiency, alternate days</li>
+                            <li><strong>Time, Speed & Distance:</strong> Trains, boats & streams, circular track</li>
+                            <li><strong>Permutation & Combination:</strong> Arrangements, selections, probability</li>
+                        </ul>
+                    </div>
+                    <div class="glass-card notes-card">
+                        <h4>🧠 Logical Reasoning</h4>
+                        <ul>
+                            <li><strong>Puzzles:</strong> Seating arrangement, floor, scheduling</li>
+                            <li><strong>Series:</strong> Number series, letter series, mixed series</li>
+                            <li><strong>Syllogisms:</strong> Venn diagram method, possibility cases</li>
+                            <li><strong>Blood Relations:</strong> Family tree, coded relations</li>
+                            <li><strong>Coding-Decoding:</strong> Letter shifting, analogy-based</li>
+                            <li><strong>Direction Sense:</strong> Distance & direction, shadow problems</li>
+                        </ul>
+                    </div>
+                </div>
+                <h3 class="mb-4">Practice Problems</h3>
+                <div id="aptitude-problems"></div>
+            </div>
+
+            <!-- DSA TAB -->
+            <div class="tab-content" id="tab-dsa">
+                <div class="grid-2 mb-8">
+                    <div class="glass-card notes-card">
+                        <h4>📦 Data Structures</h4>
+                        <ul>
+                            <li><strong>Arrays:</strong> Traversal, rotation, subarray, two-pointer</li>
+                            <li><strong>Strings:</strong> Palindrome, anagram, pattern matching</li>
+                            <li><strong>Linked List:</strong> Reversal, cycle detection, merge</li>
+                            <li><strong>Stack & Queue:</strong> Infix/postfix, next greater element</li>
+                            <li><strong>Trees:</strong> Traversal (DFS/BFS), BST, AVL, segment tree</li>
+                            <li><strong>Graphs:</strong> BFS, DFS, Dijkstra, topological sort</li>
+                        </ul>
+                    </div>
+                    <div class="glass-card notes-card">
+                        <h4>⚡ Algorithms</h4>
+                        <ul>
+                            <li><strong>Sorting:</strong> Quick sort, merge sort, counting sort</li>
+                            <li><strong>Searching:</strong> Binary search, ternary search</li>
+                            <li><strong>Recursion:</strong> Backtracking, N-Queens, subset sum</li>
+                            <li><strong>Dynamic Programming:</strong> Memoization, tabulation, LCS, knapsack</li>
+                            <li><strong>Greedy:</strong> Activity selection, Huffman, fractional knapsack</li>
+                            <li><strong>Bit Manipulation:</strong> XOR tricks, power of 2, count set bits</li>
+                        </ul>
+                    </div>
+                </div>
+                <h3 class="mb-4">Practice Problems</h3>
+                <div id="dsa-problems"></div>
+            </div>
+
+            <!-- TECHNICAL TAB -->
+            <div class="tab-content" id="tab-technical">
+                <div class="grid-2 mb-8">
+                    <div class="glass-card notes-card">
+                        <h4>🔷 Object-Oriented Programming</h4>
+                        <ul>
+                            <li><strong>4 Pillars:</strong> Encapsulation, Abstraction, Inheritance, Polymorphism</li>
+                            <li><strong>SOLID Principles:</strong> SRP, OCP, LSP, ISP, DIP</li>
+                            <li><strong>Design Patterns:</strong> Singleton, Factory, Observer, Strategy</li>
+                            <li><strong>Key Concepts:</strong> Abstract class vs Interface, composition vs inheritance
+                            </li>
+                        </ul>
+                    </div>
+                    <div class="glass-card notes-card">
+                        <h4>🗄️ Database Management (DBMS)</h4>
+                        <ul>
+                            <li><strong>Normalization:</strong> 1NF, 2NF, 3NF, BCNF</li>
+                            <li><strong>SQL:</strong> Joins, subqueries, aggregation, window functions</li>
+                            <li><strong>Transactions:</strong> ACID properties, concurrency control</li>
+                            <li><strong>Indexing:</strong> B-tree, B+ tree, hash indexing</li>
+                        </ul>
+                    </div>
+                    <div class="glass-card notes-card">
+                        <h4>🌐 Computer Networks</h4>
+                        <ul>
+                            <li><strong>OSI Model:</strong> 7 layers with protocols at each layer</li>
+                            <li><strong>TCP vs UDP:</strong> Connection-oriented vs connectionless</li>
+                            <li><strong>HTTP/HTTPS:</strong> Methods, status codes, REST API concepts</li>
+                            <li><strong>DNS, DHCP, NAT:</strong> How the internet works under the hood</li>
+                        </ul>
+                    </div>
+                    <div class="glass-card notes-card">
+                        <h4>🖥️ Operating Systems</h4>
+                        <ul>
+                            <li><strong>Process Management:</strong> Scheduling (FCFS, SJF, RR), deadlocks</li>
+                            <li><strong>Memory Management:</strong> Paging, segmentation, virtual memory</li>
+                            <li><strong>File Systems:</strong> Allocation methods, disk scheduling</li>
+                            <li><strong>Synchronization:</strong> Mutex, semaphore, readers-writers</li>
+                        </ul>
+                    </div>
+                </div>
+                <h3 class="mb-4">Practice Problems</h3>
+                <div id="technical-problems"></div>
+            </div>
+
+            <!-- HR TAB -->
+            <div class="tab-content" id="tab-hr">
+                <div class="grid-2 mb-8">
+                    <div class="glass-card notes-card">
+                        <h4>💡 HR Interview Tips</h4>
+                        <ul>
+                            <li>Research the company thoroughly before the interview</li>
+                            <li>Use the STAR method (Situation, Task, Action, Result)</li>
+                            <li>Be honest about strengths and areas of improvement</li>
+                            <li>Prepare 2-3 compelling stories from your experience</li>
+                            <li>Ask thoughtful questions about the role and team</li>
+                            <li>Show enthusiasm and cultural fit</li>
+                        </ul>
+                    </div>
+                    <div class="glass-card notes-card">
+                        <h4>⚠️ Common Mistakes to Avoid</h4>
+                        <ul>
+                            <li>Speaking negatively about previous employers</li>
+                            <li>Not having a clear answer for "Tell me about yourself"</li>
+                            <li>Giving generic answers without specific examples</li>
+                            <li>Not asking any questions to the interviewer</li>
+                            <li>Over-emphasizing salary expectations early on</li>
+                            <li>Lack of confidence or over-confidence</li>
+                        </ul>
+                    </div>
+                </div>
+                <h3 class="mb-4">Common HR Questions</h3>
+                <div id="hr-problems"></div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="nav-logo">
+                    <span class="logo-icon">🚀</span>
+                    <span>Career<span class="gradient-text">Launch</span></span>
+                </div>
+                <div class="footer-links">
+                    <a href="jobs.html">Jobs</a>
+                    <a href="preparation.html">Preparation</a>
+                    <a href="companies.html">Companies</a>
+                    <a href="dsa.html">DSA Sheet</a>
+                </div>
+            </div>
+            <div class="footer-copy">© 2026 CareerLaunch. Built for ambitious engineers.</div>
+        </div>
+    </footer>
+
+    <script src="js/app.js"></script>
+    <script src="js/preparation.js"></script>
+</body>
+
+</html>

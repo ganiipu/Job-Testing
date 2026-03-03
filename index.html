@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Your all-in-one job portal and placement preparation platform. Find jobs, practice DSA, aptitude, and ace your interviews.">
+  <title>CareerLaunch — Job Portal & Prep Hub</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- Navbar -->
+  <nav class="navbar" id="navbar">
+    <div class="container">
+      <a href="index.html" class="nav-logo">
+        <span class="logo-icon">🚀</span>
+        <span>Career<span class="gradient-text">Launch</span></span>
+      </a>
+      <div class="nav-links" id="navLinks">
+        <a href="index.html" class="active">Home</a>
+        <a href="jobs.html">Jobs</a>
+        <a href="preparation.html">Preparation</a>
+        <a href="companies.html">Companies</a>
+        <a href="dsa.html">DSA Sheet</a>
+      </div>
+      <button class="hamburger" id="hamburger" aria-label="Toggle menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- Hero -->
+  <section class="hero" id="hero">
+    <div class="orb orb-1"></div>
+    <div class="orb orb-2"></div>
+    <div class="orb orb-3"></div>
+    <div class="container">
+      <div class="hero-content">
+        <h1>Your <span class="gradient-text">Career Journey</span> Starts Here</h1>
+        <p>Find top jobs, master DSA, crack aptitude tests, and explore company hiring processes — all in one powerful platform.</p>
+        <div class="hero-search">
+          <div class="search-box">
+            <span class="search-icon">🔍</span>
+            <input type="text" placeholder="Search jobs, topics, companies..." id="heroSearch">
+            <button class="btn btn-primary btn-sm" onclick="handleHeroSearch()">Search</button>
+          </div>
+        </div>
+        <div class="stats-grid">
+          <div class="stat-item">
+            <div class="stat-number" data-target="500">0</div>
+            <div class="stat-label">Job Listings</div>
+          </div>
+          <div class="stat-item">
+            <div class="stat-number" data-target="300">0</div>
+            <div class="stat-label">DSA Problems</div>
+          </div>
+          <div class="stat-item">
+            <div class="stat-number" data-target="50">0</div>
+            <div class="stat-label">Companies</div>
+          </div>
+          <div class="stat-item">
+            <div class="stat-number" data-target="10000">0</div>
+            <div class="stat-label">Users Placed</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Features -->
+  <section class="section" id="features">
+    <div class="container">
+      <div class="section-header animate-in">
+        <h2>Everything You Need to <span class="gradient-text">Get Hired</span></h2>
+        <p>A complete ecosystem for placement preparation and job hunting, built for ambitious engineers.</p>
+      </div>
+      <div class="grid-4 animate-in">
+        <a href="jobs.html" class="glass-card feature-card" id="feature-jobs">
+          <div class="feature-icon" style="background: rgba(124,58,237,0.15); color: var(--accent-1);">💼</div>
+          <h3>Job Portal</h3>
+          <p>Browse curated openings from top companies. Filter by role, location, and experience.</p>
+        </a>
+        <a href="preparation.html" class="glass-card feature-card" id="feature-prep">
+          <div class="feature-icon" style="background: rgba(6,182,212,0.15); color: var(--accent-2);">📚</div>
+          <h3>Preparation Hub</h3>
+          <p>Aptitude, DSA, Technical & HR preparation with notes and practice problems.</p>
+        </a>
+        <a href="companies.html" class="glass-card feature-card" id="feature-companies">
+          <div class="feature-icon" style="background: rgba(236,72,153,0.15); color: var(--accent-3);">🏢</div>
+          <h3>Company Insights</h3>
+          <p>Exam patterns, syllabus, eligibility and hiring rounds for major recruiters.</p>
+        </a>
+        <a href="dsa.html" class="glass-card feature-card" id="feature-dsa">
+          <div class="feature-icon" style="background: rgba(16,185,129,0.15); color: var(--accent-5);">🧩</div>
+          <h3>DSA Sheet</h3>
+          <p>Topic-wise curated problem list with difficulty ratings and progress tracking.</p>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- How it works -->
+  <section class="section" style="background: var(--bg-secondary);">
+    <div class="container">
+      <div class="section-header animate-in">
+        <h2>How <span class="gradient-text">CareerLaunch</span> Works</h2>
+        <p>A simple three-step journey from preparation to placement.</p>
+      </div>
+      <div class="grid-3 animate-in">
+        <div class="glass-card" style="text-align:center; padding:36px;">
+          <div style="font-size:2.5rem; margin-bottom:16px;">📖</div>
+          <h3 style="margin-bottom:8px;">1. Prepare</h3>
+          <p>Study notes, solve aptitude & DSA problems, and review technical concepts.</p>
+        </div>
+        <div class="glass-card" style="text-align:center; padding:36px;">
+          <div style="font-size:2.5rem; margin-bottom:16px;">🎯</div>
+          <h3 style="margin-bottom:8px;">2. Target</h3>
+          <p>Research companies, understand their hiring process, and know what to expect.</p>
+        </div>
+        <div class="glass-card" style="text-align:center; padding:36px;">
+          <div style="font-size:2.5rem; margin-bottom:16px;">🏆</div>
+          <h3 style="margin-bottom:8px;">3. Get Hired</h3>
+          <p>Apply to matching jobs, nail the interview, and land your dream role.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section class="section">
+    <div class="container text-center animate-in">
+      <h2 style="margin-bottom:16px;">Ready to <span class="gradient-text">Launch Your Career</span>?</h2>
+      <p style="max-width:500px; margin:0 auto 32px;">Join thousands of students and professionals who have accelerated their career with CareerLaunch.</p>
+      <div style="display:flex; gap:16px; justify-content:center; flex-wrap:wrap;">
+        <a href="jobs.html" class="btn btn-primary">Browse Jobs →</a>
+        <a href="dsa.html" class="btn btn-secondary">Start DSA Prep →</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-content">
+        <div class="nav-logo">
+          <span class="logo-icon">🚀</span>
+          <span>Career<span class="gradient-text">Launch</span></span>
+        </div>
+        <div class="footer-links">
+          <a href="jobs.html">Jobs</a>
+          <a href="preparation.html">Preparation</a>
+          <a href="companies.html">Companies</a>
+          <a href="dsa.html">DSA Sheet</a>
+        </div>
+      </div>
+      <div class="footer-copy">© 2026 CareerLaunch. Built for ambitious engineers.</div>
+    </div>
+  </footer>
+
+  <script src="js/app.js"></script>
+</body>
+</html>
